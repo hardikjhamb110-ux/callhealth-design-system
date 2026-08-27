@@ -1,0 +1,29 @@
+{
+  "name": "@callhealth/design-system",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "React design system implementation for the CallHealth healthcare/service UI language.",
+  "license": "MIT",
+  "files": ["dist", "index.css", "README.md"],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./index.css": "./index.css"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.8.0"
+  }
+}

@@ -1,0 +1,117 @@
+/* @figr-fonts:start — generated, do not edit */
+@font-face { font-family: "Montserrat"; src: url("https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Ew-Y3tcoqK5.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Montserrat"; src: url("https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtZ6Ew-Y3tcoqK5.ttf") format("truetype"); font-weight: 500; font-display: swap; }
+/* @figr-fonts:end */
+
+/*
+ * Design tokens — generated from Figma sweep.
+ *
+ * Edit freely. Re-importing from Figma will overwrite this file
+ * (v1; per-token override sidecar lands later).
+ */
+
+@theme {
+  /* border-width */
+  --border-width-weight-0-05: 0.050228px; /* figma:VariableID:2655:3324 · figma-key:11e8f28a05395319a42c9397bf8fec81dca1c7b1 · figr:t_d138fc1bb9ec0687 */
+  --border-width-weight-0-09: 0.09375px; /* figma:VariableID:2655:3316 · figma-key:cb17632790cce910105e92fd33039e9b43ad0886 · figr:t_8f8f85dec567825a */
+  --border-width-weight-0-52: 0.52px; /* figma:VariableID:2655:3350 · figma-key:52a4406718dc900fa8f6732189733747e096be87 · figr:t_11e4b2e5fd693f59 */
+  --border-width-weight-0-78: 0.78125px; /* figma:VariableID:2655:3336 · figma-key:0fb81482212e8ec1d7fe73d9b9f9eacc2ef2f41d · figr:t_9d9fc50ed082ed7b */
+  --border-width-weight-1: 1px; /* figma:VariableID:2655:3471 · figma-key:36310b2844fd7fdf629b726c52a3b9f96fdcecbb · figr:t_2a555e54d6c4124e */
+  --border-width-weight-1-04: 1.0375px; /* figma:VariableID:2655:3304 · figma-key:ee3aedee6f36346158249c9d11c8c83486d1c312 · figr:t_e183f30286092334 */
+  --border-width-weight-1-56: 1.56px; /* figma:VariableID:2655:3352 · figma-key:68e7b13ddd16004014b3915bbcfbf1332f46ad9a · figr:t_65a9e800c4d9b5cb */
+
+  /* color */
+  --color-disabled: #27399026; /* figma:VariableID:2945:15256 · figma-key:e15a566c056c993e4461ef3029803f94b9c5c986 · figr:t_d5528d732c7f01a0 */
+  --color-hover: #0e2077; /* figma:VariableID:2945:15254 · figma-key:a60348bc216a05230f0a08f5c14a2e2d781a0f36 · figr:t_bdfa04708d2ad710 */
+  --color-light-amber-100: #ddd2b5; /* figma:VariableID:2945:15450 · figma-key:a114a6b2c26b88ccb3cae7062b5381d1fd80f176 · figr:t_713278683b756341 */
+  --color-light-amber-200: #cabc91; /* figma:VariableID:2945:15455 · figma-key:21edadc77274001954398a8cd1c79f2b40a9b893 · figr:t_c95c6d8b1845e67a */
+  --color-light-amber-300: #b8a76e; /* figma:VariableID:2945:15460 · figma-key:ba8dcd310b1dc22219bd35ffb7a5fd1fcb21c581 · figr:t_4223113a7b5d34a6 */
+  --color-light-amber-400: #a4924b; /* figma:VariableID:2945:15465 · figma-key:8cc254a68f2cadcd66b10c0a78480d06ecddd393 · figr:t_5d1f8b842ca1ca72 */
+  --color-light-amber-50: #eee8d9; /* figma:VariableID:2945:15445 · figma-key:6c6e1431390ba045129a0034153b75a4e0caef60 · figr:t_1d111ac01e1b6759 */
+  --color-light-amber-500: #907e27; /* figma:VariableID:2945:15470 · figma-key:791422df3ee1c9e39b75892bc21de83931f693cb · figr:t_d13c902cd0f43fb5 */
+  --color-light-amber-600: #776823; /* figma:VariableID:2945:15475 · figma-key:abf4a1324afd520bce304e1bffcacbff38b7cbd9 · figr:t_d1b8f1123300caef */
+  --color-light-amber-700: #5f531e; /* figma:VariableID:2945:15480 · figma-key:42e3ff7e83b7a28677d8ed326187f7eed1baa6e9 · figr:t_624afce0058563af */
+  --color-light-amber-800: #473e19; /* figma:VariableID:2945:15485 · figma-key:7ff25c2bfac204fa5bad860e35d5186d853cb954 · figr:t_4c28ad798929379c */
+  --color-light-amber-900: #312b14; /* figma:VariableID:2945:15490 · figma-key:811863231c3bdd483d0244f75172f90e5495f0cc · figr:t_d7d07d659a7ddd60 */
+  --color-light-amber-950: #1d190d; /* figma:VariableID:2945:15495 · figma-key:5ff0222e0f433335b10ad0d593d2718d95a5c2d8 · figr:t_d3029cfd8fdb3727 */
+  --color-light-blue-100: #bbb8da; /* figma:VariableID:2945:15393 · figma-key:b59827c0212e99454e07188f43fed6704c3d132e · figr:t_fe27b564012df216 */
+  --color-light-blue-200: #9996c7; /* figma:VariableID:2945:15398 · figma-key:faba7a667de5cbbc3923458b765ef65abf26cc84 · figr:t_43c903bc160d714d */
+  --color-light-blue-300: #7775b5; /* figma:VariableID:2945:15403 · figma-key:0642d34cc8fe7fc35300d6aba3ea28fbea8c7636 · figr:t_3eaf1810aa9cecfd */
+  --color-light-blue-400: #5356a2; /* figma:VariableID:2945:15408 · figma-key:00a709655d354e4be274980045973d37a3e2fa76 · figr:t_cb333e05383eec16 */
+  --color-light-blue-50: #dddbec; /* figma:VariableID:2945:15388 · figma-key:72d4308ee5efb0dfbe43328bd74f22abdc29c07f · figr:t_2e1749ec75e9281f */
+  --color-light-blue-500: #273990; /* figma:VariableID:2945:15413 · figma-key:551a662dc7b970db00e677b4b2cf525471fe2611 · figr:t_e23e25669642ffd5 */
+  --color-light-blue-600: #253077; /* figma:VariableID:2945:15418 · figma-key:52cc9af7f9e0f0d480e37233b836e0aeb5f43c76 · figr:t_2b1c4df2d1d89b32 */
+  --color-light-blue-700: #21285e; /* figma:VariableID:2945:15423 · figma-key:7e3e4de2f185231fd4b91b57a496d14e7539843f · figr:t_a4ca054a03c5feeb */
+  --color-light-blue-800: #1d1f47; /* figma:VariableID:2945:15428 · figma-key:022cfb037c541025cf31df02d0f784fff54e5c62 · figr:t_be8c820b7bfe9c5d */
+  --color-light-blue-900: #171730; /* figma:VariableID:2945:15433 · figma-key:300b4f7628a97d500a8107cb19264fc5504aa5ec · figr:t_96e06107abfc7700 */
+  --color-light-blue-950: #100e1c; /* figma:VariableID:2945:15438 · figma-key:797d7b56474d8791370c968b143daf2d4045dc7a · figr:t_5b48d9e9d6cafa40 */
+  --color-pressed: #00065d; /* figma:VariableID:2945:15255 · figma-key:e2802b693cb214cc5d0c442f8e15ecbf50ad7a72 · figr:t_aff8da736a779ad8 */
+  --color-primary: #273990; /* figma:VariableID:2945:15244 · figma-key:5554e52e1094b288622169181baf4c3488b9e6fb · figr:t_51ae848cbe110558 */
+  --color-secondary: #ffffff; /* figma:VariableID:2945:15245 · figma-key:9d6d9ed38b5a17a3d05e75d3a49bb7a7a76f1c6e · figr:t_12af7e64838839b3 */
+  --color-azure-15: #212529; /* figma:VariableID:2655:3370 · figma-key:788b403087efc7a4bb07148e304c05cd41bb8b94 · figr:t_b479d25c4830f354 */
+  --color-azure-43: #006fdb; /* figma:VariableID:2655:3326 · figma-key:60a57932b89fa4b44983ba50f1c8a31c11cc905e · figr:t_249f25dad946a8ff */
+  --color-black-solid: #000000; /* figma:VariableID:2655:3308 · figma-key:b70c8ee6d743732cca4bb74553f8ac17e7e03b75 · figr:t_dd13fe9306cc8379 */
+  --color-blue-16: #151c3e; /* figma:VariableID:2655:3468 · figma-key:b1f61e772d8acdd9b7232e8eebb0f9f99fec2258 · figr:t_48fee286f1fbcdeb */
+  --color-blue-30: #1f3178; /* figma:VariableID:2655:3422 · figma-key:c4314abc21234cdd733bc67aaad129f5f5f20112 · figr:t_6bd3430b9e8fa23d */
+  --color-blue-35: #273c8d; /* figma:VariableID:2655:3305 · figma-key:3c5a00ef6d1d301f63e0b31e461f7a4a9620604f · figr:t_622b0c5b11be871e */
+  --color-blue-36: #273990; /* figma:VariableID:2655:3353 · figma-key:47f422be31d5d9f22dadd02686b29b10e5c7e764 · figr:t_3eae2dc50d23581d */
+  --color-chartreuse-green-49: #6fb444; /* figma:VariableID:2655:3306 · figma-key:1fca8ac26b03d4ebf9f2a17ad3c304fc876c06a8 · figr:t_f18a3a61f940e2c2 */
+  --color-grey-13: #202020; /* figma:VariableID:2655:3337 · figma-key:a03dab8cbdf08e7646bc5101ee91810fe125a019 · figr:t_20bdc48eb5e93d34 */
+  --color-grey-20: #333333; /* figma:VariableID:2655:3317 · figma-key:0fe39159de1474a7934c7aa781443c458d428a3f · figr:t_d79d91115e7bd083 */
+  --color-grey-44: #707070; /* figma:VariableID:2655:3351 · figma-key:efbff44327a83c3e87a56bbe2a5f7113f78c8e20 · figr:t_a4fec1f23d8f585a */
+  --color-grey-94: #efefef; /* figma:VariableID:2655:3549 · figma-key:f6419f036f3b5fe067bbed9f1354b6cc13f27787 · figr:t_7ec0cb9f5f3917b2 */
+  --color-grey-94-74: #efefefbd; /* figma:VariableID:2655:3530 · figma-key:a4e9398540b995eff49a39314c103c740536ea25 · figr:t_0fd976df9e57d78a */
+  --color-red-70: #fd6972; /* figma:VariableID:2655:3325 · figma-key:b26ad52b86a61f1c209092bfcb8d334d72d961b3 · figr:t_290f37a6b4c2c1e6 */
+  --color-white-solid: #ffffff; /* figma:VariableID:2655:3307 · figma-key:eb1dd56923e31bc956f5f6acff044d0eefddde2b · figr:t_04d6de8f2a3c8c78 */
+
+  /* opacity */
+  --opacity-100: 100%; /* figma:VariableID:2655:3303 · figma-key:0ce6f7f7d97084c62518af83f93c32d7696f6ad7 · figr:t_beb24a7c14893dab */
+
+  /* font-weight */
+  --font-weight-400: 400; /* figma:VariableID:2655:3360 · figma-key:16b206b415261af629a09ceacbdd9d731d9507bd · figr:t_61a2679a86c9689d */
+  --font-weight-500: 500; /* figma:VariableID:2655:3428 · figma-key:c7331c1dfd79f66c6ae9fcffd272d28a749a1532 · figr:t_5d56052cac7c0c41 */
+
+  /* leading */
+  --leading-21: 21px; /* figma:VariableID:2655:3434 · figma-key:302e23656086c5cba90955eeec83f477b2434d5c · figr:t_f022e40afe9af2a4 */
+  --leading-24: 24px; /* figma:VariableID:2655:3361 · figma-key:08ed1c94eaf602f53172ef3023181275f99eafd8 · figr:t_81b4ca2fdd8821e4 */
+
+  /* spacing */
+  --spacing-height-1200: 1200px; /* figma:VariableID:2655:3418 · figma-key:173ca8413beccba7e1f1108be0f485175c52773d · figr:t_98905725caebfd57 */
+  --spacing-height-72: 72px; /* figma:VariableID:2655:3481 · figma-key:8da11811a0d84fba809fa96acef0e6409e1c5a11 · figr:t_15e6580e93bb1fe4 */
+  --spacing-item-spacing-13: 13px; /* figma:VariableID:2655:3528 · figma-key:ce1007d93b14d6573a07a84b3473e0bff619eece · figr:t_9f0cd55b7fa24687 */
+  --spacing-item-spacing-14: 14px; /* figma:VariableID:2655:3432 · figma-key:95f025ff8c8beb966a198262491c5ab3299b53e4 · figr:t_b21078711aff551d */
+  --spacing-width-1320: 1320px; /* figma:VariableID:2655:3425 · figma-key:242bfb01c7852a071a01187db10a6e99cfa8a79f · figr:t_20294594bcd98d44 */
+
+  /* text */
+  --text-16: 16px; /* figma:VariableID:2655:3359 · figma-key:bfd1e9991429b87f3443a4811975d5d5fd66a577 · figr:t_1f6703ddfc0f4b4e */
+  --text-20: 20px; /* figma:VariableID:2655:3427 · figma-key:c240bc44ecbc9a5d7f58eb107dd25167327f18ef · figr:t_1b94d09219a0ab9e */
+
+  /* tracking */
+  --tracking-0-5: 0.5px; /* figma:VariableID:2655:3429 · figma-key:2d3b2e160823bdbe6e9b78083cbaa43c3e57dc05 · figr:t_5b31a092c16e6896 */
+
+  /* font (families) */
+  --font-montserrat: "Montserrat", sans-serif;
+
+}
+
+@utility text-www-callhealth-com-montserrat-regular { /* figma-text-style:S:5ab59e3d52b672dc1974f3b339fcf236c5cca0bf, · name:www.callhealth.com/Montserrat/Regular */
+  font-family: var(--font-montserrat);
+  font-size: var(--text-16);
+  line-height: var(--leading-24);
+  font-weight: var(--font-weight-400);
+}
+
+@utility text-www-callhealth-com-semantic-heading-1 { /* figma-text-style:S:a0b4c8a4af609877657d3c17ad1c65031932d492, · name:www.callhealth.com/Semantic/Heading 1 */
+  font-family: var(--font-montserrat);
+  font-size: var(--text-20);
+  line-height: var(--leading-24);
+  font-weight: var(--font-weight-500);
+  letter-spacing: var(--tracking-0-5);
+}
+
+@utility text-www-callhealth-com-semantic-item { /* figma-text-style:S:d5d7db0cbd779e318da4749f351890bacd55cca5, · name:www.callhealth.com/Semantic/Item */
+  font-family: var(--font-montserrat);
+  font-size: var(--spacing-item-spacing-14);
+  line-height: var(--leading-21);
+  font-weight: var(--font-weight-400);
+}
